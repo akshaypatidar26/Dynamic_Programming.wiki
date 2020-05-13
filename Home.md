@@ -1,0 +1,1 @@
+This problem is similar to the  0 - 1 Knapsack Problem, in this problem, the output value is a boolean so we are using the "OR"( || ) operator in place of Max.
